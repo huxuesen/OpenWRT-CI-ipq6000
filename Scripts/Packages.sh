@@ -54,6 +54,10 @@ UPDATE_PACKAGE "aurora-config" "eamonxg/luci-app-aurora-config" "master"
 UPDATE_PACKAGE "kucat" "sirpdboy/luci-theme-kucat" "master"
 UPDATE_PACKAGE "kucat-config" "sirpdboy/luci-app-kucat-config" "master"
 
+#MaoFan主题与仪表盘（钉版v1.3.4，packages四件套放入package/maofan）
+git clone --depth=1 --single-branch --branch v1.3.4 "https://github.com/huladabang/luci-theme-maofan.git"
+mkdir -p maofan && cp -rf luci-theme-maofan/packages/* maofan/ && rm -rf luci-theme-maofan
+
 #UPDATE_PACKAGE "homeproxy" "VIKINGYFY/homeproxy" "main"
 UPDATE_PACKAGE "momo" "nikkinikki-org/OpenWrt-momo" "main"
 UPDATE_PACKAGE "nikki" "nikkinikki-org/OpenWrt-nikki" "main"
